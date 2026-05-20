@@ -1,0 +1,9 @@
+text,label
+"Win money now",spam
+"Claim your free prize",spam
+"Meeting scheduled tomorrow",ham
+"Project submission update",ham
+"Congratulations you won lottery",spam
+"Let's discuss project details",ham
+"Get free recharge instantly",spam
+"Team meeting at 5 PM",ham
